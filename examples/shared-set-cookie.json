@@ -1,0 +1,34 @@
+{
+  "entries": [
+    {
+      "method": "GET",
+      "url": "https://app.example.com/api/me",
+      "headers": {
+        "sec-fetch-site": "same-origin"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "cache-control": "s-maxage=60",
+          "set-cookie": "sid=abc; Path=/"
+        }
+      },
+      "body": "A"
+    },
+    {
+      "method": "GET",
+      "url": "https://app.example.com/api/me",
+      "headers": {
+        "sec-fetch-site": "same-origin"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "cache-control": "s-maxage=60",
+          "set-cookie": "sid=abc; Path=/"
+        }
+      },
+      "body": "A"
+    }
+  ]
+}

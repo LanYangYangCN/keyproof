@@ -1,0 +1,28 @@
+{
+  "entries": [
+    {
+      "method": "POST",
+      "url": "https://app.example.com/api/orders",
+      "headers": {},
+      "response": {
+        "status": 200,
+        "headers": {
+          "cache-control": "s-maxage=60"
+        }
+      },
+      "body": "{\"id\":1}"
+    },
+    {
+      "method": "POST",
+      "url": "https://app.example.com/api/orders/2",
+      "headers": {},
+      "response": {
+        "status": 200,
+        "headers": {
+          "cache-control": "s-maxage=60"
+        }
+      },
+      "body": "{\"id\":2}"
+    }
+  ]
+}

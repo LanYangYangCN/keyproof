@@ -1,0 +1,34 @@
+{
+  "entries": [
+    {
+      "method": "GET",
+      "url": "https://cdn.example.net/pixel",
+      "headers": {
+        "sec-fetch-site": "cross-site",
+        "origin": "https://app.example.com"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "set-cookie": "track=1; SameSite=None; Secure; Path=/"
+        }
+      },
+      "body": "A"
+    },
+    {
+      "method": "GET",
+      "url": "https://cdn.example.net/pixel",
+      "headers": {
+        "sec-fetch-site": "cross-site",
+        "origin": "https://app.example.com"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "set-cookie": "track=1; SameSite=None; Secure; Path=/"
+        }
+      },
+      "body": "A"
+    }
+  ]
+}

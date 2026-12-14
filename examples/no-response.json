@@ -1,0 +1,37 @@
+{
+  "entries": [
+    {
+      "method": "GET",
+      "url": "https://app.example.com/lost",
+      "headers": {}
+    },
+    {
+      "method": "GET",
+      "url": "https://app.example.com/b",
+      "headers": {
+        "accept-language": "en"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "vary": "accept-language"
+        }
+      },
+      "body": "B"
+    },
+    {
+      "method": "GET",
+      "url": "https://app.example.com/b",
+      "headers": {
+        "accept-language": "zh"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "vary": "accept-language"
+        }
+      },
+      "body": "C"
+    }
+  ]
+}

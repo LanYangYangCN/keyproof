@@ -1,0 +1,34 @@
+{
+  "entries": [
+    {
+      "method": "GET",
+      "url": "https://app.example.com/api/items",
+      "headers": {
+        "accept-language": "en",
+        "accept-encoding": "gzip"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "vary": "accept-language"
+        }
+      },
+      "body": "A"
+    },
+    {
+      "method": "GET",
+      "url": "https://app.example.com/api/items",
+      "headers": {
+        "accept-language": "zh",
+        "accept-encoding": "br"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "vary": "accept-encoding"
+        }
+      },
+      "body": "B"
+    }
+  ]
+}

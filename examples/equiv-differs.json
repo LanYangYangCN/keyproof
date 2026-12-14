@@ -1,0 +1,28 @@
+{
+  "entries": [
+    {
+      "method": "GET",
+      "url": "https://app.example.com/a%2Fb",
+      "headers": {},
+      "response": {
+        "status": 200,
+        "headers": {
+          "content-type": "text/plain"
+        }
+      },
+      "body": "file named a/b"
+    },
+    {
+      "method": "GET",
+      "url": "https://app.example.com/a/b",
+      "headers": {},
+      "response": {
+        "status": 200,
+        "headers": {
+          "content-type": "text/plain"
+        }
+      },
+      "body": "directory a, file b"
+    }
+  ]
+}

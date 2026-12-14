@@ -1,0 +1,34 @@
+{
+  "entries": [
+    {
+      "method": "GET",
+      "url": "https://app.example.com/a",
+      "headers": {
+        "sec-fetch-site": "cross-site",
+        "origin": "https://other.test"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "set-cookie": "sid=1; Partitioned; Path=/"
+        }
+      },
+      "body": "A"
+    },
+    {
+      "method": "GET",
+      "url": "https://app.example.com/a",
+      "headers": {
+        "sec-fetch-site": "cross-site",
+        "origin": "https://other.test"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "set-cookie": "sid=1; Partitioned; Path=/"
+        }
+      },
+      "body": "A"
+    }
+  ]
+}

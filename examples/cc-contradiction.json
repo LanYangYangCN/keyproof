@@ -1,0 +1,34 @@
+{
+  "entries": [
+    {
+      "method": "GET",
+      "url": "https://app.example.com/report",
+      "headers": {
+        "accept-language": "en"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "vary": "accept-language",
+          "cache-control": "no-store, public"
+        }
+      },
+      "body": "A"
+    },
+    {
+      "method": "GET",
+      "url": "https://app.example.com/report",
+      "headers": {
+        "accept-language": "zh"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "vary": "accept-language",
+          "cache-control": "no-store"
+        }
+      },
+      "body": "B"
+    }
+  ]
+}

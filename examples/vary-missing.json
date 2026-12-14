@@ -1,0 +1,32 @@
+{
+  "entries": [
+    {
+      "method": "GET",
+      "url": "https://app.example.com/api/items",
+      "headers": {
+        "accept-language": "en-US"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "content-type": "application/json"
+        }
+      },
+      "body": "{\"items\":[1],\"lang\":\"en\"}"
+    },
+    {
+      "method": "GET",
+      "url": "https://app.example.com/api/items",
+      "headers": {
+        "accept-language": "zh-CN"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "content-type": "application/json"
+        }
+      },
+      "body": "{\"items\":[1],\"lang\":\"zh\"}"
+    }
+  ]
+}

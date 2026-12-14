@@ -1,0 +1,32 @@
+{
+  "entries": [
+    {
+      "method": "GET",
+      "url": "https://app.example.com/api/me",
+      "headers": {
+        "cookie": "sid=a"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "cache-control": "s-maxage=60"
+        }
+      },
+      "body": "A"
+    },
+    {
+      "method": "GET",
+      "url": "https://app.example.com/api/me",
+      "headers": {
+        "cookie": "sid=b"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "cache-control": "s-maxage=60"
+        }
+      },
+      "body": "B"
+    }
+  ]
+}

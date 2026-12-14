@@ -1,0 +1,28 @@
+{
+  "entries": [
+    {
+      "method": "GET",
+      "url": "https://app.example.com/health",
+      "headers": {},
+      "response": {
+        "status": 200,
+        "headers": {
+          "content-type": "text/plain"
+        }
+      },
+      "body": "ok"
+    },
+    {
+      "method": "GET",
+      "url": "https://app.example.com/health",
+      "headers": {},
+      "response": {
+        "status": 200,
+        "headers": {
+          "content-type": "text/plain"
+        }
+      },
+      "body": "ok"
+    }
+  ]
+}

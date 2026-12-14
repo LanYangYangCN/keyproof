@@ -1,0 +1,46 @@
+{
+  "entries": [
+    {
+      "method": "GET",
+      "url": "https://app.example.com/report",
+      "headers": {
+        "accept-language": "en"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "vary": "accept-language"
+        }
+      },
+      "body": "A"
+    },
+    {
+      "method": "GET",
+      "url": "https://app.example.com/report",
+      "headers": {
+        "accept-language": "zh"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "vary": "accept-language"
+        }
+      },
+      "body": "B"
+    },
+    {
+      "method": "GET",
+      "url": "https://app.example.com/report/",
+      "headers": {
+        "accept-language": "en"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "vary": "accept-language"
+        }
+      },
+      "body": "C"
+    }
+  ]
+}

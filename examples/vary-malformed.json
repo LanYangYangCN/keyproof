@@ -1,0 +1,32 @@
+{
+  "entries": [
+    {
+      "method": "GET",
+      "url": "https://app.example.com/a",
+      "headers": {
+        "accept-language": "en"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "vary": "Accept-Language, accept-language, "
+        }
+      },
+      "body": "A"
+    },
+    {
+      "method": "GET",
+      "url": "https://app.example.com/a",
+      "headers": {
+        "accept-language": "zh"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "vary": "Accept-Language, accept-language, "
+        }
+      },
+      "body": "B"
+    }
+  ]
+}

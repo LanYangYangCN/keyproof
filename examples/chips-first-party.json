@@ -1,0 +1,32 @@
+{
+  "entries": [
+    {
+      "method": "GET",
+      "url": "https://app.example.com/a",
+      "headers": {
+        "sec-fetch-site": "same-origin"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "set-cookie": "sid=a; Partitioned; Secure; Path=/"
+        }
+      },
+      "body": "A"
+    },
+    {
+      "method": "GET",
+      "url": "https://app.example.com/a",
+      "headers": {
+        "sec-fetch-site": "same-origin"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "set-cookie": "sid=a; Partitioned; Secure; Path=/"
+        }
+      },
+      "body": "A"
+    }
+  ]
+}
